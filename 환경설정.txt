@@ -1,0 +1,20 @@
+99. 실험 환경 
+- Desktop PC 에 CatchGame 진행할수 있도록 텐서플로우, Cuda등 설정
+
+tensorflow=1.13.1
+Python=3.6.8
+tensorflow를 pip로 설치시 옵션에
+Python버전을 반드시 기술해야
+
+python 3.7.16,
+tensorflow(cpu) 1.15.0
+
+텐서플로우
+Desktop - 1.15 버전 설치되어 있음
+Laptop  -  2.13.0  설치 ( 최신 2.15)
+Cuda  - v.12.2
+ CUDA Version: 12.2  MSVC 192930148
+cuda_12.2.2_537.13_windows.exe
+cuDNN - v.12.2
+cudnn-windows-x86_64-8.9.4.25_cuda12-archive.zip
+ Driver Version - v.537.13
